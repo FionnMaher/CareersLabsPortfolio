@@ -3,39 +3,58 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f5f2ea">
+    <meta name="theme-color" content="#0000aa">
     <meta name="description" content="Fionn Maher's professional development portfolio.">
     <title>Fionn Maher — Portfolio menu</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
     <script>if (new URLSearchParams(location.search).has("pixel-transition") && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("pixel-transition-pending");</script>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="retro.css">
     <script src="script.js" defer></script>
+    <script src="retro.js" defer></script>
   </head>
-  <body class="menu-locked">
+  <body class="dos-page dos-home-page">
     <a class="skip-link" href="#main">Skip to menu</a>
-    <main id="main">
-      <section class="hero section-wrap portfolio-home" id="home" aria-labelledby="hero-title">
-        <div class="retro-screen">
-          <div class="retro-screen-top"><span><i></i> FIONN MAHER — PERSONAL PORTFOLIO</span><span>1P&nbsp; 000001</span></div>
-          <div class="retro-scene" aria-hidden="true"><span class="scene-sun"></span><span class="scene-star scene-star-one"></span><span class="scene-star scene-star-two"></span><span class="scene-star scene-star-three"></span><span class="scene-mountain scene-mountain-back"></span><span class="scene-mountain scene-mountain-front"></span><span class="scene-ground"></span></div>
-          <div class="retro-screen-main">
-            <p class="retro-kicker">★ &nbsp; WELCOME, PLAYER_01 &nbsp; ★</p>
-            <h1 id="hero-title">Fionn Maher<span>.</span></h1>
-            <p class="retro-subtitle">SOFTWARE ENGINEERING STUDENT</p>
-            <div class="retro-divider"><span></span><i>✳</i><span></span></div>
-            <nav class="retro-menu" aria-label="Main menu" aria-describedby="menu-instructions">
-              <a class="retro-menu-item is-selected" href="about.html" aria-current="true"><svg class="selection-arrow" aria-hidden="true" viewBox="0 0 40 56"><path fill-rule="evenodd" d="M8 0h8v8h8v8h8v8h8v8h-8v8h-8v8h-8v8H8v-4H0V4h8V0zm4 12h4v8h8v4h8v8h-8v4h-8v8h-4V12z"/></svg><span>About me</span></a>
-              <a class="retro-menu-item" href="projects.html"><svg class="selection-arrow" aria-hidden="true" viewBox="0 0 40 56"><path fill-rule="evenodd" d="M8 0h8v8h8v8h8v8h8v8h-8v8h-8v8h-8v8H8v-4H0V4h8V0zm4 12h4v8h8v4h8v8h-8v4h-8v8h-4V12z"/></svg><span>Projects</span></a>
-              <a class="retro-menu-item" href="events.html"><svg class="selection-arrow" aria-hidden="true" viewBox="0 0 40 56"><path fill-rule="evenodd" d="M8 0h8v8h8v8h8v8h8v8h-8v8h-8v8h-8v8H8v-4H0V4h8V0zm4 12h4v8h8v4h8v8h-8v4h-8v8h-4V12z"/></svg><span>Events</span></a>
-            </nav>
-            <p class="retro-instructions" id="menu-instructions"><span class="keycap">↑</span><span class="keycap">↓</span> SELECT <span class="instruction-divider">/</span> <span class="keycap keycap-enter">ENTER</span> OPEN</p>
-          </div>
-          <div class="retro-screen-bottom"><span>▲ PROFESSIONAL DEVELOPMENT PORTFOLIO</span><span>CHOOSE A PAGE TO ENTER</span></div>
-          <span class="retro-scanlines" aria-hidden="true"></span>
+
+    <header class="dos-menubar">
+      <span class="dos-menubar-logo" aria-hidden="true">≡</span>
+      <nav class="dos-menubar-nav" aria-label="Portfolio pages">
+        <a href="about.html" data-hotkey="a"><u>A</u>bout</a>
+        <a href="projects.html" data-hotkey="p"><u>P</u>rojects</a>
+        <a href="events.html" data-hotkey="e"><u>E</u>vents</a>
+        <a href="index.html" aria-current="page"><u>M</u>enu</a>
+      </nav>
+      <span class="dos-menubar-file">C:\FIONN\MENU.EXE</span>
+      <span class="dos-clock" id="dos-clock" aria-hidden="true">00:00</span>
+    </header>
+
+    <main id="main" class="dos-home" >
+      <section class="dos-window dos-home-window" id="home" aria-labelledby="hero-title">
+        <span class="dos-window-label">[■]══ MENU.EXE ══</span>
+        <p class="dos-prompt"><span class="dos-path">C:\FIONN&gt;</span> <span class="dos-typed" style="--chars: 4">menu</span><span class="dos-cursor" aria-hidden="true">_</span></p>
+        <h1 id="hero-title">FIONN MAHER</h1>
+        <p class="dos-subtitle">Immersive Software Engineering student · University of Limerick</p>
+        <p class="dos-comment">{ Professional development portfolio: what I've learned, and how I'm growing as a software engineer. }</p>
+
+        <div class="dos-dialog dos-home-menu">
+          <span class="dos-dialog-title">═ SELECT A PAGE ═</span>
+          <nav class="dos-menu" aria-label="Main menu" aria-describedby="menu-instructions">
+            <a class="dos-menu-item is-selected" href="about.html" aria-current="true"><span class="dos-menu-arrow" aria-hidden="true">►</span><span class="dos-menu-name"><u>A</u>bout me</span><span class="dos-menu-file">ABOUT.TXT</span></a>
+            <a class="dos-menu-item" href="projects.html"><span class="dos-menu-arrow" aria-hidden="true">►</span><span class="dos-menu-name"><u>P</u>rojects</span><span class="dos-menu-file">PROJECTS.TXT</span></a>
+            <a class="dos-menu-item" href="events.html"><span class="dos-menu-arrow" aria-hidden="true">►</span><span class="dos-menu-name"><u>E</u>vents</span><span class="dos-menu-file">EVENTS.LOG</span></a>
+          </nav>
+          <p class="dos-home-help" id="menu-instructions"><b>↑↓</b> Select · <b>Enter</b> Open · <b>A</b>/<b>P</b>/<b>E</b> Jump</p>
         </div>
       </section>
     </main>
+
+    <footer class="dos-statusbar">
+      <a href="about.html"><b>A</b> About</a>
+      <a href="projects.html"><b>P</b> Projects</a>
+      <a href="events.html"><b>E</b> Events</a>
+      <span class="dos-statusbar-info">640K OK · Ready</span>
+    </footer>
   </body>
 </html>

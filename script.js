@@ -1,6 +1,6 @@
-const retroMenu = document.querySelector(".retro-menu");
+const retroMenu = document.querySelector(".retro-menu, .dos-menu");
 const menuItems = retroMenu
-  ? Array.from(retroMenu.querySelectorAll(".retro-menu-item"))
+  ? Array.from(retroMenu.querySelectorAll(".retro-menu-item, .dos-menu-item"))
   : [];
 const home = document.querySelector("#home");
 const isMenuRoute = () => window.location.hash === "" || window.location.hash === "#home";
@@ -13,21 +13,12 @@ if (isArrivingWithTransition) {
   window.history.replaceState(null, "", `${destination.pathname}${destination.search}${destination.hash}`);
 }
 
+// Page changes load like an old dial-up web page: the screen blanks,
+// then the new page is drawn in from top to bottom, a strip at a time.
 function createPixelTransition(state) {
   const overlay = document.createElement("div");
-  overlay.className = `pixel-transition is-${state}`;
+  overlay.className = `line-transition is-${state}`;
   overlay.setAttribute("aria-hidden", "true");
-
-  const columns = 24;
-  const rows = 14;
-  for (let row = 0; row < rows; row += 1) {
-    for (let column = 0; column < columns; column += 1) {
-      const pixel = document.createElement("span");
-      pixel.className = "pixel-transition-cell";
-      pixel.style.setProperty("--pixel-delay", `${column * 22 + row * 3}ms`);
-      overlay.append(pixel);
-    }
-  }
   document.body.append(overlay);
   return overlay;
 }
@@ -36,7 +27,7 @@ if (isArrivingWithTransition) {
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reducedMotion) {
     const overlay = createPixelTransition("revealing");
-    window.setTimeout(() => overlay.remove(), 850);
+    window.setTimeout(() => overlay.remove(), 1800);
   }
   document.documentElement.classList.remove("pixel-transition-pending");
 }
@@ -181,7 +172,7 @@ document.addEventListener("click", (event) => {
   event.preventDefault();
   destinationUrl.searchParams.set(transitionParameter, "1");
   createPixelTransition("covering");
-  window.setTimeout(() => window.location.assign(destinationUrl.href), 760);
+  window.setTimeout(() => window.location.assign(destinationUrl.href), 180);
 });
 
 const year = document.querySelector("#current-year");

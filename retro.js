@@ -96,3 +96,23 @@ document.querySelectorAll("dialog.dos-modal").forEach((modal) => {
   // A window stays where it was left, but is pulled back on screen if the browser was resized.
   new MutationObserver(() => modal.open && keepOnScreen(modal)).observe(modal, { attributes: true, attributeFilter: ["open"] });
 });
+
+// ---------- 2005 MySpace touches ----------
+
+// A visit counter in the status bar. It counts this browser's visits only.
+const statusInfo = document.querySelector(".dos-statusbar-info");
+if (statusInfo) {
+  let visits = 1;
+  try {
+    visits = Number(localStorage.getItem("fionn-visits") || 0) + 1;
+    localStorage.setItem("fionn-visits", String(visits));
+  } catch {
+    /* storage blocked: show 1 */
+  }
+  const counter = document.createElement("span");
+  counter.className = "dos-visits";
+  counter.innerHTML = `your visits: <b>${String(visits).padStart(6, "0")}</b>`;
+  statusInfo.before(counter);
+  counter.style.marginLeft = "auto";
+  statusInfo.style.marginLeft = "0";
+}
