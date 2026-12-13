@@ -3,76 +3,185 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f5f2ea">
+    <meta name="theme-color" content="#0000aa">
     <meta name="description" content="About Fionn Maher: professional identity, values, career interests, and personal development plan.">
     <title>About me — Fionn Maher</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
     <script>if (new URLSearchParams(location.search).has("pixel-transition") && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("pixel-transition-pending");</script>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="about-retro.css">
     <script src="script.js" defer></script>
+    <script src="about-retro.js" defer></script>
   </head>
-  <body class="portfolio-page">
+  <body class="dos-page">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="page-header">
-      <a class="wordmark" href="index.html" aria-label="Back to Fionn Maher's menu"><span class="wordmark-icon">F</span><span>FM<span class="wordmark-period">.</span></span></a>
-      <span class="page-header-label">01 / ABOUT ME</span>
-      <nav class="page-navigation" aria-label="Portfolio pages"><a class="current-page" href="about.html" aria-current="page">About me</a><a href="projects.html">Projects</a><a href="events.html">Events</a><a class="return-link" href="index.html">← Main menu</a></nav>
+
+    <header class="dos-menubar">
+      <a class="dos-menubar-logo" href="index.html" aria-label="Back to main menu">≡</a>
+      <nav class="dos-menubar-nav" aria-label="Portfolio pages">
+        <a href="about.html" aria-current="page" data-hotkey="a"><u>A</u>bout</a>
+        <a href="projects.html" data-hotkey="p"><u>P</u>rojects</a>
+        <a href="events.html" data-hotkey="e"><u>E</u>vents</a>
+        <a href="index.html" data-hotkey="m"><u>M</u>enu</a>
+      </nav>
+      <span class="dos-menubar-file">C:\FIONN\ABOUT.TXT</span>
+      <span class="dos-clock" id="dos-clock" aria-hidden="true">00:00</span>
     </header>
-    <main id="main">
-      <section class="page-hero section-wrap" aria-labelledby="about-title">
-        <p class="eyebrow"><span class="status-dot"></span> PROFESSIONAL IDENTITY <span class="eyebrow-divider">/</span> 20% OF PORTFOLIO</p>
-        <h1 id="about-title">A little about <span class="serif-italic">me.</span></h1>
-        <p class="page-lead">Introduce yourself as an emerging professional: what you bring, what matters to you, and where you hope to go.</p>
+
+    <main id="main" class="dos-desktop">
+
+      <!-- Title window -->
+      <section class="dos-window dos-window-title" aria-labelledby="about-title">
+        <span class="dos-window-label">[■]══ WHOAMI.EXE ══</span>
+        <p class="dos-prompt"><span class="dos-path">C:\FIONN&gt;</span> <span class="dos-typed">whoami</span><span class="dos-cursor" aria-hidden="true">_</span></p>
+        <h1 id="about-title">FIONN MAHER</h1>
+        <p class="dos-subtitle">Immersive Software Engineering student · University of Limerick · v1.0 (Year 1)</p>
+        <p class="dos-comment">{ Introduce yourself as an emerging professional: what you bring, what matters to you, and where you hope to go. }</p>
       </section>
-      <section class="portfolio-section about-section section-wrap" aria-labelledby="identity-title">
-        <div class="section-heading"><span class="section-number">01 / ABOUT ME</span><span class="weight-label">20%</span><span class="heading-rule"></span><span class="section-note">Professional identity &amp; online presence</span></div>
-        <div class="about-layout">
-          <div class="about-lead">
-            <h2 class="section-title" id="identity-title">A professional introduction, <span class="serif-italic">in my own words.</span></h2>
-            <p class="section-intro">Write a short biography that tells employers who you are, what you bring, and where you hope to go.</p>
-            <div class="asset-links">
-              <div class="asset-link"><span class="asset-link-icon">in</span><span><strong>LinkedIn profile</strong><small>Required — add your profile link</small></span><span class="asset-link-arrow">↗</span></div>
-              <div class="asset-link"><span class="asset-link-icon">CV</span><span><strong>CV / résumé</strong><small>Optional — add a shareable PDF link</small></span><span class="asset-link-arrow">↗</span></div>
-              <div class="asset-link"><span class="asset-link-icon">@</span><span><strong>Professional contact</strong><small>Add an email address you’re happy to share</small></span><span class="asset-link-arrow">↗</span></div>
+
+      <!-- 01 About me -->
+      <section class="dos-window" aria-labelledby="identity-title">
+        <span class="dos-window-label">[■]══ 01 / ABOUT ME ══ 20% ══</span>
+        <div class="dos-about-grid">
+          <div>
+            <h2 id="identity-title"><span class="dos-keyword">procedure</span> Introduction;</h2>
+            <p class="dos-indent dos-bio">I'm Fionn, an Immersive Software Engineering student at the University of Limerick, from Portarlington, Co. Laois. I take pride in doing high-quality work and finding efficient ways to get there. What I enjoy most is problem solving: breaking a hard problem down and coming up with an inventive solution, like when I built my own gym app, GymTrack, to track my workouts. In the future, I want to work at the frontier of AI.</p>
+
+            <h3 class="dos-keyword-line"><span class="dos-keyword">procedure</span> WhatDrivesMe;</h3>
+            <p class="dos-indent dos-bio">What I love about problem solving is that it can make a real difference to people's daily lives. Even small gains in efficiency, like saving someone time on a task they do every day, add up to a better quality of life. I saw this first-hand when I built GymTrack to solve a problem in my own routine. I want to push technology forward and make a measurable difference in the world, and software engineering is how I plan to do that.</p>
+
+            <h3 class="dos-keyword-line"><span class="dos-keyword">uses</span> Links;</h3>
+            <div class="dos-buttons">
+              <a class="dos-button" href="https://www.linkedin.com/in/fionn-maher-465239449/" target="_blank" rel="noopener">LinkedIn <small>Fionn Maher ↗</small></a>
+              <button class="dos-button" type="button" data-modal-open="cv-modal" aria-haspopup="dialog">CV.PDF <small>view</small></button>
+              <a class="dos-button" href="mailto:fionnmaher21@outlook.com">Email <small>fionnmaher21@outlook.com</small></a>
             </div>
           </div>
-          <div class="about-details">
-            <div class="portrait-frame page-portrait" aria-label="Add a professional photograph">
-              <div class="portrait-frame-top"><span>YOUR PROFESSIONAL PHOTO</span><span>ADD IMAGE</span></div>
-              <div class="portrait-mark" aria-hidden="true">F<span>.</span></div>
-              <div class="portrait-frame-bottom"><strong>Professional photograph</strong><span>Add a clear, current photo suitable for sharing with employers.</span></div>
+
+          <figure class="dos-photo" aria-label="Professional photograph placeholder">
+            <div class="dos-photo-screen">
+              <div class="dos-photo-empty" aria-hidden="true"><span>NO IMAGE</span><span>LOADED</span><span class="dos-photo-bar">░░▒▒▓▓██</span></div>
             </div>
-            <article class="add-item"><span class="mono-label">KEY SKILLS</span><h3>Show skills you can evidence</h3><p>Add technical and transferable skills, linking each to a project, experience, feedback, or other evidence.</p></article>
-            <article class="add-item"><span class="mono-label">CAREER INTERESTS</span><h3>What would you like to explore?</h3><p>Describe the areas, roles, or problems in software engineering that interest you and why.</p></article>
+            <figcaption>PHOTO.BMP — add a clear, current photo</figcaption>
+          </figure>
+        </div>
+
+        <div class="dos-split">
+          <div class="dos-panel">
+            <h3><span class="dos-keyword">const</span> KEY_SKILLS</h3>
+            <ol class="dos-list">
+              <li><span class="dos-skill">Problem solving</span> → <span class="dos-evidence">placed 3rd in the national Bebras Challenge 2025 (5th–6th Year category)</span></li>
+              <li><span class="dos-skill">Organisation</span> → <span class="dos-evidence">I build my own study plans for exams and stick to them, which helped me achieve 544 points in the Leaving Certificate</span></li>
+              <li><span class="dos-skill">Java programming</span> → <span class="dos-evidence">I solve problems in Java on LeetCode to test and sharpen my skills and learn new techniques</span></li>
+            </ol>
+          </div>
+          <div class="dos-panel">
+            <h3><span class="dos-keyword">var</span> CareerInterests</h3>
+            <p class="dos-evidence">I want to work in AI, at companies like OpenAI or Anthropic that are developing brand-new technology.</p>
+            <p class="dos-evidence">I'm also interested in OpenChip. My brother works there, and seeing some of the work he does has really impressed me.</p>
           </div>
         </div>
       </section>
-      <section class="portfolio-section values-section" aria-labelledby="values-title">
-        <div class="section-wrap">
-          <div class="section-heading"><span class="section-number">02 / LEARN MORE</span><span class="weight-label">10%</span><span class="heading-rule"></span><span class="section-note">Values, strengths &amp; aspirations</span></div>
-          <div class="section-heading-copy"><h2 class="section-title" id="values-title">What matters to <span class="serif-italic">how I work.</span></h2><p class="section-intro">Choose three professional values. Use examples from workshop activities, teamwork, academic projects, or personal experience.</p></div>
-          <div class="value-grid">
-            <article class="value-card"><span class="value-card-number">01</span><span class="mono-label">PROFESSIONAL VALUE</span><h3>Your first value</h3><p>Name a value that matters to you and add an example that demonstrates it.</p><div class="value-card-foot">HOW DOES IT SHAPE TEAMWORK?</div></article>
-            <article class="value-card"><span class="value-card-number">02</span><span class="mono-label">PROFESSIONAL VALUE</span><h3>Your second value</h3><p>Name a value that matters to you and add an example that demonstrates it.</p><div class="value-card-foot">HOW DOES IT SHAPE TEAMWORK?</div></article>
-            <article class="value-card"><span class="value-card-number">03</span><span class="mono-label">PROFESSIONAL VALUE</span><h3>Your third value</h3><p>Name a value that matters to you and add an example that demonstrates it.</p><div class="value-card-foot">HOW DOES IT ALIGN WITH YOUR GOALS?</div></article>
-          </div>
-          <div class="values-afterthought"><span>ALSO REFLECT ON</span><p>Your strengths and motivations, what you aspire to do, and how these values align with your career goals.</p></div>
+
+      <!-- 02 Values -->
+      <section class="dos-window" aria-labelledby="values-title">
+        <span class="dos-window-label">[■]══ 02 / LEARN MORE ══ 10% ══</span>
+        <h2 id="values-title"><span class="dos-keyword">type</span> Values = (Honesty, Respect, Integrity);</h2>
+        <p class="dos-comment">{ Three professional values, each backed by an example from workshops, teamwork, projects, or personal experience. }</p>
+
+        <div class="dos-dialogs">
+          <article class="dos-dialog">
+            <span class="dos-dialog-title">═ VALUE_01 ═</span>
+            <h3>Honesty</h3>
+            <p>I believe that being honest is part of being a good, functioning member of society, and I always try to tell the truth when I can.</p>
+            <p class="dos-dialog-foot">&gt; If I'm not honest with my coworkers, how can I expect them to trust me with responsibility?</p>
+          </article>
+          <article class="dos-dialog">
+            <span class="dos-dialog-title">═ VALUE_02 ═</span>
+            <h3>Respect</h3>
+            <p>I respect other people even when I don't necessarily like them or get along with them, and I treat every person as an equal.</p>
+            <p class="dos-dialog-foot">&gt; If I don't respect my team, how can we communicate properly?</p>
+          </article>
+          <article class="dos-dialog">
+            <span class="dos-dialog-title">═ VALUE_03 ═</span>
+            <h3>Integrity</h3>
+            <p>I always do my own work, and I never take advantage of others or take credit for their work. I help others whenever I can.</p>
+            <p class="dos-dialog-foot">&gt; I believe working together as a team is the best way to see results.</p>
+          </article>
+        </div>
+
+        <div class="dos-note">
+          <h3 class="dos-note-tag">VALUES IN MY CAREER</h3>
+          <p>I believe that working with honesty, respect and integrity in mind will show my employers and coworkers that I am reliable, trustworthy and hardworking: someone who can be depended on for important tasks.</p>
         </div>
       </section>
-      <section class="portfolio-section next-section section-wrap" aria-labelledby="next-title">
-        <div class="section-heading"><span class="section-number">07 / WHERE AM I GOING NEXT?</span><span class="weight-label">10%</span><span class="heading-rule"></span><span class="section-note">Personal development plan</span></div>
-        <div class="next-layout">
-          <div><h2 class="section-title" id="next-title">A direction, <span class="serif-italic">not a finished map.</span></h2><p class="section-intro">Set specific, achievable next steps connected to your development and career aspirations.</p></div>
-          <div class="pdp-table" role="table" aria-label="Personal development plan">
-            <div class="pdp-row pdp-header" role="row"><span role="columnheader">FOCUS</span><span role="columnheader">ACTION I WILL TAKE</span><span role="columnheader">BY WHEN</span><span role="columnheader">EVIDENCE OF PROGRESS</span></div>
-            <div class="pdp-row" role="row"><span class="pdp-empty" role="cell">Add a development goal</span><span class="pdp-empty" role="cell">Add a practical next step</span><span class="pdp-empty" role="cell">Add a date</span><span class="pdp-empty" role="cell">Add how you’ll know</span></div>
-            <div class="pdp-row" role="row"><span class="pdp-empty" role="cell">Add a development goal</span><span class="pdp-empty" role="cell">Add a practical next step</span><span class="pdp-empty" role="cell">Add a date</span><span class="pdp-empty" role="cell">Add how you’ll know</span></div>
-          </div>
+
+      <!-- 07 Next steps -->
+      <section class="dos-window" aria-labelledby="next-title">
+        <span class="dos-window-label">[■]══ 07 / WHERE AM I GOING NEXT? ══ 10% ══</span>
+        <h2 id="next-title"><span class="dos-keyword">while</span> not Graduated <span class="dos-keyword">do</span></h2>
+        <div class="dos-goals-intro">
+        <p class="dos-bio">I set these goals after this module showed me what my future employers will expect from me, and which skills are most valuable in the software engineering field. Each one is a specific step towards becoming the kind of engineer I want to be.</p>
+          <button class="dos-button" type="button" data-modal-open="resources-modal" aria-haspopup="dialog">array: resource list</button>
         </div>
+
+        <table class="dos-table">
+          <caption class="sr-only">Personal development plan</caption>
+          <thead>
+            <tr><th scope="col">FOCUS</th><th scope="col">ACTION I WILL TAKE</th><th scope="col">BY WHEN</th><th scope="col">EVIDENCE OF PROGRESS</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="dos-evidence">Learn more about 3D printing</td><td class="dos-evidence">Take online courses on designing 3D-printable models</td><td class="dos-evidence">End of 2026</td><td class="dos-evidence">New models added to my 3D model portfolio</td></tr>
+            <tr><td class="dos-evidence">Add new features to GymTrack, starting with correct-form examples for exercises</td><td class="dos-evidence">Research online videos demonstrating correct form and build them into the app</td><td class="dos-evidence">End of January 2027</td><td class="dos-evidence">An updated version of GymTrack with the new features released</td></tr>
+            <tr><td class="dos-evidence">Understand how advanced LLMs work, and how they learn and improve</td><td class="dos-evidence">Read tech publications such as WIRED and TechCrunch to follow developments in AI</td><td class="dos-evidence">End of the academic year (April 2027)</td><td class="dos-evidence">Test myself on how LLMs learn and improve to check my understanding</td></tr>
+            <tr><td class="dos-evidence">Improve my understanding of the economy and the sectors that work alongside software engineering</td><td class="dos-evidence">Read books such as <cite>How to Think Like an Economist</cite></td><td class="dos-evidence">April 2027</td><td class="dos-evidence">Books added to my reading list</td></tr>
+            <tr><td class="dos-evidence">Solve at least 100 problems in Java on LeetCode</td><td class="dos-evidence">Practise regularly, choosing approachable problems that build my skills step by step</td><td class="dos-evidence">End of 2027</td><td class="dos-evidence">My solved-problem count on my LeetCode profile</td></tr>
+          </tbody>
+        </table>
+        <p class="dos-end"><span class="dos-keyword">end</span>;</p>
       </section>
     </main>
-    <footer class="page-footer section-wrap"><a href="index.html">← Return to main menu</a><nav aria-label="More portfolio pages"><a href="projects.html">Next: Projects →</a><a href="events.html">Events →</a></nav></footer>
+
+    <footer class="dos-statusbar">
+      <a href="index.html" data-hotkey="Escape"><b>Esc</b> Menu</a>
+      <a href="projects.html"><b>P</b> Projects</a>
+      <a href="events.html"><b>E</b> Events</a>
+      <span class="dos-statusbar-info">640K OK · Ln 1, Col 1</span>
+    </footer>
+    <dialog class="dos-modal" id="cv-modal" aria-labelledby="cv-modal-title">
+      <div class="dos-modal-bar">
+        <a class="dos-modal-download" href="assets/Fionn_Maher_CV.pdf" download="Fionn_Maher_CV.pdf">[↓] Download</a>
+        <span class="dos-modal-title" id="cv-modal-title">══ CV.PDF ══</span>
+        <button class="dos-modal-close" type="button" data-modal-close aria-label="Close CV">[■]</button>
+      </div>
+      <iframe class="dos-modal-frame" src="about:blank" data-src="assets/Fionn_Maher_CV.pdf#view=FitH" title="Fionn Maher's CV"></iframe>
+      <p class="dos-modal-status"><b>Esc</b> Close <span>·</span> <a href="assets/Fionn_Maher_CV.pdf" target="_blank" rel="noopener">Open in new tab ↗</a></p>
+    </dialog>
+    <dialog class="dos-modal dos-modal-small" id="resources-modal" aria-labelledby="resources-modal-title">
+      <div class="dos-modal-bar">
+        <span class="dos-modal-spacer" aria-hidden="true"></span>
+        <span class="dos-modal-title" id="resources-modal-title">══ RESOURCES.DAT ══</span>
+        <button class="dos-modal-close" type="button" data-modal-close aria-label="Close resource list">[■]</button>
+      </div>
+      <div class="dos-modal-body">
+        <p class="dos-res-decl"><span class="dos-keyword">const</span> resources: <span class="dos-keyword">array</span>[0..9] <span class="dos-keyword">of</span> Resource = (</p>
+        <ol class="dos-res-list" start="0">
+        <li><span class="dos-res-index">[0]</span> <span class="dos-res-name">"How to Think Like an Economist"</span><span class="dos-res-sep">,</span> <span class="dos-res-type">{ book }</span></li>
+        <li><span class="dos-res-index">[1]</span> <span class="dos-res-name">"Tinkercad 3D Printing Curriculum"</span><span class="dos-res-sep">,</span> <span class="dos-res-type">{ course }</span></li>
+        <li><span class="dos-res-index">[2]</span> <span class="dos-res-name">"Hard Fork"</span><span class="dos-res-sep">,</span> <span class="dos-res-type">{ podcast }</span></li>
+        <li><span class="dos-res-index">[3]</span> <span class="dos-res-name">"The Vergecast"</span><span class="dos-res-sep">,</span> <span class="dos-res-type">{ podcast }</span></li>
+        <li><span class="dos-res-index">[4]</span> <span class="dos-res-name">"WIRED"</span><span class="dos-res-sep">,</span> <span class="dos-res-type">{ blog }</span></li>
+        <li><span class="dos-res-index">[5]</span> <span class="dos-res-name">"TechCrunch"</span><span class="dos-res-sep">,</span> <span class="dos-res-type">{ blog }</span></li>
+        <li><span class="dos-res-index">[6]</span> <span class="dos-res-name">"Be the Unicorn"</span><span class="dos-res-sep">,</span> <span class="dos-res-type">{ book }</span></li>
+        <li><span class="dos-res-index">[7]</span> <span class="dos-res-name">"3Blue1Brown"</span><span class="dos-res-sep">,</span> <span class="dos-res-type">{ content creator }</span></li>
+        <li><span class="dos-res-index">[8]</span> <span class="dos-res-name">"Branch Education"</span><span class="dos-res-sep">,</span> <span class="dos-res-type">{ content creator }</span></li>
+        <li><span class="dos-res-index">[9]</span> <span class="dos-res-name">"The Pragmatic Engineer"</span> <span class="dos-res-type">{ newsletter }</span></li>
+        </ol>
+        <p class="dos-res-decl">);</p>
+      </div>
+      <p class="dos-modal-status"><b>Esc</b> Close <span>·</span> 10 items loaded</p>
+    </dialog>
   </body>
 </html>
