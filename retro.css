@@ -1,5 +1,5 @@
 /* ==========================================================
-   ABOUT PAGE — early-90s DOS / text-mode IDE theme
+   PORTFOLIO PAGES — early-90s DOS / text-mode IDE theme
    Scoped to body.dos-page so other pages are unaffected.
    ========================================================== */
 
@@ -116,7 +116,7 @@
   overflow: hidden;
   vertical-align: bottom;
   white-space: nowrap;
-  animation: dos-type .9s steps(6, end) .3s both;
+  animation: dos-type .9s steps(var(--chars, 6), end) .3s both;
 }
 .dos-cursor { color: var(--dos-white); animation: dos-blink 1s steps(1, end) infinite; }
 .dos-page h1 {
@@ -128,7 +128,7 @@
 }
 .dos-subtitle { color: var(--dos-white); }
 
-@keyframes dos-type { from { width: 0; } to { width: 6ch; } }
+@keyframes dos-type { from { width: 0; } to { width: calc(var(--chars, 6) * 1ch); } }
 @keyframes dos-blink { 50% { opacity: 0; } }
 
 /* ---------- About layout ---------- */
@@ -215,6 +215,13 @@
   content: "WHY";
   line-height: 1;
 }
+.dos-dialog-foot[data-label]::before { content: attr(data-label); }
+.dos-dialog-foot a { color: var(--dos-blue-deep); text-decoration: underline; text-underline-offset: 3px; }
+.dos-dialog-foot a:hover, .dos-dialog-foot a:focus-visible { background: var(--dos-blue-deep); color: var(--dos-white); text-decoration: none; outline: none; }
+.dos-dialog-photo { display: block; margin-top: 12px; color: var(--dos-blue-deep); text-decoration: none; }
+.dos-dialog-photo img { display: block; width: 100%; height: auto; border: 3px solid var(--dos-black); box-shadow: 6px 6px 0 var(--dos-dark-grey); }
+.dos-dialog-photo span { display: block; margin-top: 8px; font-size: 18px; }
+.dos-dialog-photo:hover span, .dos-dialog-photo:focus-visible span { text-decoration: underline; }
 
 .dos-note { margin: 0; padding: 14px 20px 16px; background: var(--dos-cyan); color: var(--dos-black); }
 .dos-note-tag { color: var(--dos-white); }
@@ -331,6 +338,54 @@ body.dos-modal-open { overflow: hidden; }
 .dos-goals-intro .dos-button { flex-shrink: 0; white-space: nowrap; }
 
 @keyframes dos-pop { from { transform: scale(.6); opacity: 0; } }
+
+/* ---------- Projects page ---------- */
+.dos-dialog-kind { margin: 0 0 6px !important; color: var(--dos-red); font-size: 19px; }
+.dos-tags { display: flex; flex-wrap: wrap; gap: 10px 12px; margin: 6px 0 0; padding: 0; list-style: none; }
+.dos-tags li { padding: 0 10px; background: var(--dos-cyan); color: var(--dos-black); }
+.dos-tags li::before { content: "■ "; color: var(--dos-blue-deep); }
+
+/* ---------- Events page ---------- */
+.dos-button-small { margin-left: 10px; padding: 0 10px; font-size: 19px; box-shadow: 5px 5px 0 var(--dos-black); vertical-align: 1px; }
+.dos-button-small:active { transform: translate(5px, 5px); }
+.dos-modal-text { width: min(620px, calc(100vw - 80px)); }
+.dos-modal-text .dos-modal-body p { margin: 0 0 12px; color: var(--dos-white); line-height: 1.3; }
+.dos-modal-text .dos-modal-body p:last-child { margin-bottom: 0; }
+.dos-log { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 26px; }
+.dos-log-entry { padding: 18px 22px; border: 2px solid var(--dos-cyan); }
+.dos-log-entry-featured { display: grid; grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 30px; align-items: start; border: 4px double var(--dos-white); }
+.dos-log-meta { margin: 0 0 6px !important; color: var(--dos-grey); }
+.dos-log-index { color: var(--dos-yellow); }
+.dos-log-source { color: var(--dos-white); }
+.dos-log-source strong { color: var(--dos-yellow); font-weight: 400; }
+.dos-page .dos-log-entry h3.dos-todo { color: var(--dos-bright-cyan); }
+
+.dos-details { margin-top: 14px; }
+.dos-details summary { display: inline-block; padding: 0 12px; background: var(--dos-green); color: var(--dos-black); box-shadow: 6px 6px 0 var(--dos-black); cursor: pointer; list-style: none; }
+.dos-details summary::-webkit-details-marker { display: none; }
+.dos-details summary::before { content: "[+] "; }
+.dos-details[open] summary::before { content: "[-] "; }
+.dos-details summary:hover,
+.dos-details summary:focus-visible { background: var(--dos-yellow); outline: none; }
+.dos-details[open] summary { margin-bottom: 14px; }
+.dos-details p { color: var(--dos-white); }
+.dos-details p.dos-todo { color: var(--dos-bright-cyan); }
+.dos-details em { color: var(--dos-bright-cyan); }
+
+.dos-log-photo { margin: 0; }
+.dos-log-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 4px solid var(--dos-grey); box-shadow: 10px 10px 0 var(--dos-black); }
+.dos-log-entry-stacked { grid-template-columns: 1fr; gap: 20px; }
+.dos-log-photo-wide img { aspect-ratio: auto; }
+.dos-log-photo-portrait { max-width: 380px; justify-self: center; }
+.dos-log-photo-portrait img { aspect-ratio: auto; }
+.dos-log-source a { color: var(--dos-yellow); }
+.dos-log-source a:hover { color: var(--dos-white); }
+.dos-log-photo figcaption { margin-top: 14px; color: var(--dos-bright-cyan); font-size: 19px; }
+
+.dos-dialogs-four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 30px; }
+.dos-dialogs-four .dos-dialog p { margin: 0; }
+.dos-dialogs-four .dos-dialog p + p { margin-top: 14px; }
+.dos-industry-photo { max-width: 760px; margin: 44px auto 6px; }
 
 @media (prefers-reduced-motion: reduce) {
   .dos-modal[open] { animation: none; }

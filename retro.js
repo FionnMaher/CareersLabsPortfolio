@@ -1,4 +1,4 @@
-// About page extras: menu-bar clock and DOS-style keyboard shortcuts.
+// Retro pages: menu-bar clock, DOS-style keyboard shortcuts, and pop-up windows.
 
 const clock = document.querySelector("#dos-clock");
 function tick() {
